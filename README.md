@@ -22,12 +22,15 @@
   <a href="README.en.md">English ↗</a>
 </p>
 
-<p align="center">
-  <a href="assets/banner-white.png?raw=1#gh-light-mode-only"><img src="assets/banner-white.png" width="100%" alt="Главный экран Nomi VPN со списком локаций"></a>
-  <a href="assets/banner-black.png?raw=1#gh-dark-mode-only"><img src="assets/banner-black.png" width="100%" alt="Главный экран Nomi VPN со списком локаций"></a>
-</p>
+## Интерфейс
 
-<p align="center"><sub><a href="assets/banner-white.png?raw=1">Светлый интерфейс ↗</a> · <a href="assets/banner-black.png?raw=1">Тёмный интерфейс ↗</a></sub></p>
+### Светлая тема
+
+<a href="assets/banner-white.png?raw=1"><img src="assets/banner-white.png" width="100%" alt="Главный экран Nomi VPN в светлой теме"></a>
+
+### Тёмная тема
+
+<a href="assets/banner-black.png?raw=1"><img src="assets/banner-black.png" width="100%" alt="Главный экран Nomi VPN в тёмной теме"></a>
 
 ## Возможности
 

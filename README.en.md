@@ -22,12 +22,15 @@
   <a href="README.md">Русский ↗</a>
 </p>
 
-<p align="center">
-  <a href="assets/banner-white.png?raw=1#gh-light-mode-only"><img src="assets/banner-white.png" width="100%" alt="Nomi VPN home screen with a list of locations"></a>
-  <a href="assets/banner-black.png?raw=1#gh-dark-mode-only"><img src="assets/banner-black.png" width="100%" alt="Nomi VPN home screen with a list of locations"></a>
-</p>
+## Interface
 
-<p align="center"><sub><a href="assets/banner-white.png?raw=1">Light interface ↗</a> · <a href="assets/banner-black.png?raw=1">Dark interface ↗</a></sub></p>
+### Light theme
+
+<a href="assets/banner-white.png?raw=1"><img src="assets/banner-white.png" width="100%" alt="Nomi VPN home screen in the light theme"></a>
+
+### Dark theme
+
+<a href="assets/banner-black.png?raw=1"><img src="assets/banner-black.png" width="100%" alt="Nomi VPN home screen in the dark theme"></a>
 
 ## Features
 
