@@ -27,11 +27,11 @@
 
 ### Light theme
 
-<a href="assets/banner-white.png?raw=1"><img src="assets/banner-white.png" width="100%" alt="Nomi VPN home screen in the light theme"></a>
+<a href="assets/banner-white-en.png?raw=1"><img src="assets/banner-white-en.png" width="100%" alt="Nomi VPN home screen in the light theme"></a>
 
 ### Dark theme
 
-<a href="assets/banner-black.png?raw=1"><img src="assets/banner-black.png" width="100%" alt="Nomi VPN home screen in the dark theme"></a>
+<a href="assets/banner-black-en.png?raw=1"><img src="assets/banner-black-en.png" width="100%" alt="Nomi VPN home screen in the dark theme"></a>
 
 ## Features
 
