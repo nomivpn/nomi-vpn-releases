@@ -1,0 +1,29 @@
+name: Ошибка Windows / Windows bug
+description: Сообщить о воспроизводимой ошибке приложения / Report a reproducible app bug
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Для вопросов оплаты и аккаунта используйте раздел «Поддержка» в приложении.
+        Не добавляйте персональные данные, ссылки подписки или ключи VPN.
+        For billing and account questions, use Support in the app. Keep personal details and VPN keys out of public issues.
+  - type: input
+    id: version
+    attributes:
+      label: Версии Nomi VPN и Windows / Nomi VPN and Windows versions
+      placeholder: Nomi VPN 1.0, Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что произошло и что ожидалось / Actual and expected results
+    validations:
+      required: true
