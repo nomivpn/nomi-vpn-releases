@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest/download/NomiVPN-Windows-x64-Setup.exe"><img src="https://img.shields.io/badge/Platform-Windows%20x64-0969DA?style=for-the-badge&amp;labelColor=343942" alt="Платформа: Windows x64"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%20x64-0969DA?style=for-the-badge&amp;labelColor=343942" alt="Платформа: Windows x64"></a>
   <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest"><img src="https://img.shields.io/github/v/release/nomivpn/nomi-vpn-releases?label=Release&amp;style=for-the-badge&amp;labelColor=343942&amp;color=28784D" alt="Последний релиз"></a>
   <a href="https://t.me/nomi_vpn"><img src="https://img.shields.io/badge/Telegram-Nomi%20VPN-087EAA?style=for-the-badge&amp;labelColor=343942&amp;logo=telegram&amp;logoColor=white" alt="Канал Nomi VPN в Telegram"></a>
 </p>
@@ -11,8 +11,8 @@
 <p align="center">Подключайтесь к VPN, выбирайте локации и управляйте подпиской в одном приложении.</p>
 
 <p align="center">
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest/download/NomiVPN-Windows-x64-Setup.exe#gh-light-mode-only"><img src="assets/download-ru.svg" width="190" height="42" alt="Скачать Nomi VPN для Windows (x64)"></a>
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest/download/NomiVPN-Windows-x64-Setup.exe#gh-dark-mode-only"><img src="assets/download-ru-dark.svg" width="190" height="42" alt="Скачать Nomi VPN для Windows (x64)"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest#gh-light-mode-only"><img src="assets/download-ru.svg" width="190" height="42" alt="Скачать Nomi VPN для Windows (x64)"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest#gh-dark-mode-only"><img src="assets/download-ru-dark.svg" width="190" height="42" alt="Скачать Nomi VPN для Windows (x64)"></a>
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@
 
 ## Как начать
 
-1. Скачайте установщик для Windows x64 по кнопке выше и запустите его.
+1. Откройте последний релиз по кнопке выше. В разделе Assets скачайте и запустите установщик Windows x64.
 2. Если подписка уже оформлена в Telegram, войдите через тот же аккаунт. Также можно войти по электронной почте.
 3. Выберите локацию и нажмите кнопку подключения.
 
