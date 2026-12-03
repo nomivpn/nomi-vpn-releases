@@ -1,65 +1,65 @@
 <p align="center">
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%20x64-0969DA?style=for-the-badge&amp;labelColor=343942" alt="Платформа: Windows x64"></a>
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest"><img src="https://img.shields.io/github/v/release/nomivpn/nomi-vpn-releases?label=Release&amp;style=for-the-badge&amp;labelColor=343942&amp;color=28784D" alt="Последний релиз"></a>
-  <a href="https://t.me/nomi_vpn"><img src="https://img.shields.io/badge/Telegram-Nomi%20VPN-087EAA?style=for-the-badge&amp;labelColor=343942&amp;logo=telegram&amp;logoColor=white" alt="Канал Nomi VPN в Telegram"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%20x64-0969DA?style=for-the-badge&amp;labelColor=343942" alt="Platform: Windows x64"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest"><img src="https://img.shields.io/github/v/release/nomivpn/nomi-vpn-releases?label=Release&amp;style=for-the-badge&amp;labelColor=343942&amp;color=28784D" alt="Latest release"></a>
+  <a href="https://t.me/nomi_vpn"><img src="https://img.shields.io/badge/Telegram-Nomi%20VPN-087EAA?style=for-the-badge&amp;labelColor=343942&amp;logo=telegram&amp;logoColor=white" alt="Nomi VPN channel on Telegram"></a>
 </p>
 
-<p align="center"><img src="assets/nomi-logo.png" width="72" height="72" alt="Логотип Nomi VPN"></p>
+<p align="center"><img src="assets/nomi-logo.png" width="72" height="72" alt="Nomi VPN logo"></p>
 
-<h1 align="center">Nomi VPN для Windows</h1>
+<h1 align="center">Nomi VPN for Windows</h1>
 
-<p align="center">Подключайтесь к VPN, выбирайте локации и управляйте подпиской в одном приложении.</p>
+<p align="center">Connect to the VPN, choose a location, and manage your subscription in one app.</p>
 
 <p align="center">
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest#gh-light-mode-only"><img src="assets/download-ru.svg" width="190" height="42" alt="Скачать Nomi VPN для Windows (x64)"></a>
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest#gh-dark-mode-only"><img src="assets/download-ru-dark.svg" width="190" height="42" alt="Скачать Nomi VPN для Windows (x64)"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest#gh-light-mode-only"><img src="assets/download-en.svg" width="190" height="42" alt="Download Nomi VPN for Windows (x64)"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest#gh-dark-mode-only"><img src="assets/download-en-dark.svg" width="190" height="42" alt="Download Nomi VPN for Windows (x64)"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest">Релизы ↗</a> ·
-  <a href="https://nomivpn.com/">Сайт ↗</a> ·
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest">Releases ↗</a> ·
+  <a href="https://nomivpn.com/">Website ↗</a> ·
   <a href="https://t.me/nomi_vpn">Telegram ↗</a> ·
-  <a href="https://t.me/nomivpn_support">Поддержка ↗</a> ·
-  <a href="README.en.md">English ↗</a>
+  <a href="https://t.me/nomivpn_support">Support ↗</a> ·
+  <a href="README.ru.md">Русский ↗</a>
 </p>
 
-## Интерфейс
+## Interface
 
-### Светлая тема
+### Light theme
 
-<a href="assets/banner-white.png?raw=1"><img src="assets/banner-white.png" width="100%" alt="Главный экран Nomi VPN в светлой теме"></a>
+<a href="assets/banner-white.png?raw=1"><img src="assets/banner-white.png" width="100%" alt="Nomi VPN home screen in the light theme"></a>
 
-### Тёмная тема
+### Dark theme
 
-<a href="assets/banner-black.png?raw=1"><img src="assets/banner-black.png" width="100%" alt="Главный экран Nomi VPN в тёмной теме"></a>
+<a href="assets/banner-black.png?raw=1"><img src="assets/banner-black.png" width="100%" alt="Nomi VPN home screen in the dark theme"></a>
 
-## Возможности
+## Features
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong>Автовыбор и ручной выбор локации</strong><br>Доверьте выбор приложению или найдите нужную страну и добавьте её в избранное.</td>
-    <td width="50%" valign="top"><strong>Правила маршрутизации</strong><br>Выберите, какие сайты и приложения будут работать через VPN, а какие напрямую.</td>
+    <td width="50%" valign="top"><strong>Automatic and manual location selection</strong><br>Let Nomi pick a location, or choose a country and save it to your favorites.</td>
+    <td width="50%" valign="top"><strong>Routing rules</strong><br>Choose which sites and apps use the VPN and which connect directly.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>Единый аккаунт</strong><br>Войдите через Telegram или по почте. Управляйте подпиской, балансом и устройствами из приложения.</td>
-    <td width="50%" valign="top"><strong>Подключение телефона</strong><br>Откройте QR-код в разделе «Устройства». На телефоне появится инструкция для вашей платформы.</td>
+    <td width="50%" valign="top"><strong>One account</strong><br>Sign in with Telegram or email. Manage your subscription, balance, and devices in the app.</td>
+    <td width="50%" valign="top"><strong>Connect a phone</strong><br>Open the QR code in Devices. Your phone will show setup instructions for its platform.</td>
   </tr>
 </table>
 
-## Как начать
+## Getting started
 
-1. Откройте последний релиз по кнопке выше. В разделе Assets скачайте и запустите установщик Windows x64.
-2. Если подписка уже оформлена в Telegram, войдите через тот же аккаунт. Также можно войти по электронной почте.
-3. Выберите локацию и нажмите кнопку подключения.
+1. Open the latest release using the button above. Under Assets, download and run the Windows x64 installer.
+2. If you already subscribed through Telegram, sign in with the same Telegram account. You can also sign in by email.
+3. Choose a location and connect.
 
-Интерфейс доступен на русском и английском, в светлой и тёмной темах. Все версии установщика собраны в разделе [Releases](https://github.com/nomivpn/nomi-vpn-releases/releases).
+The app supports English and Russian, with light and dark themes. Find all installer versions under [Releases](https://github.com/nomivpn/nomi-vpn-releases/releases).
 
-## Помощь
+## Support
 
-По вопросам подключения, аккаунта и оплаты напишите через раздел **Поддержка** в приложении или в [Telegram](https://t.me/nomivpn_support). Для ошибок интерфейса и других воспроизводимых проблем можно [создать задачу на GitHub](https://github.com/nomivpn/nomi-vpn-releases/issues/new/choose).
+For connection, account, or payment help, open **Support** in the app or message us on [Telegram](https://t.me/nomivpn_support). To report a reproducible app bug, [open an issue on GitHub](https://github.com/nomivpn/nomi-vpn-releases/issues/new/choose).
 
 ---
 
-[Условия использования](https://nomivpn.com/terms) · [Политика конфиденциальности](https://nomivpn.com/privacy)
+[Terms of Service](https://nomivpn.com/terms) · [Privacy Policy](https://nomivpn.com/privacy)
 
-Установщик включает [Xray-core](https://github.com/XTLS/Xray-core) и [Wintun](https://www.wintun.net/).
+The installer includes [Xray-core](https://github.com/XTLS/Xray-core) and [Wintun](https://www.wintun.net/).
