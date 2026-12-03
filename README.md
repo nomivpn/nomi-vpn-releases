@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest/download/NomiVPN-Windows-x64-Setup.exe"><img src="https://img.shields.io/badge/Platform-Windows%20x64-0969DA?style=for-the-badge&amp;labelColor=343942" alt="Платформа: Windows x64"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest"><img src="https://img.shields.io/github/v/release/nomivpn/nomi-vpn-releases?label=Release&amp;style=for-the-badge&amp;labelColor=343942&amp;color=28784D" alt="Последний релиз"></a>
+  <a href="https://t.me/nomi_vpn"><img src="https://img.shields.io/badge/Telegram-Nomi%20VPN-087EAA?style=for-the-badge&amp;labelColor=343942&amp;logo=telegram&amp;logoColor=white" alt="Канал Nomi VPN в Telegram"></a>
+</p>
+
 <p align="center"><img src="assets/nomi-logo.png" width="72" height="72" alt="Логотип Nomi VPN"></p>
 
 <h1 align="center">Nomi VPN для Windows</h1>
@@ -9,20 +15,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest">Последний релиз</a> ·
-  <a href="https://nomivpn.com/">Сайт</a> ·
-  <a href="https://t.me/nomi_vpn">Telegram</a> ·
-  <a href="https://t.me/nomivpn_support">Поддержка</a> ·
-  <a href="README.en.md">English</a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest">Релизы ↗</a> ·
+  <a href="https://nomivpn.com/">Сайт ↗</a> ·
+  <a href="https://t.me/nomi_vpn">Telegram ↗</a> ·
+  <a href="https://t.me/nomivpn_support">Поддержка ↗</a> ·
+  <a href="README.en.md">English ↗</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-black.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-white.png">
-  <img src="assets/banner-white.png" width="100%" alt="Главный экран Nomi VPN с подключённой локацией, выбранным тарифом и списком серверов">
-</picture>
+<p align="center">
+  <a href="assets/banner-white.png?raw=1#gh-light-mode-only"><img src="assets/banner-white.png" width="100%" alt="Главный экран Nomi VPN со списком локаций"></a>
+  <a href="assets/banner-black.png?raw=1#gh-dark-mode-only"><img src="assets/banner-black.png" width="100%" alt="Главный экран Nomi VPN со списком локаций"></a>
+</p>
 
-<sub>Скриншоты в полном разрешении: <a href="assets/banner-white.png?raw=1">светлая тема</a> · <a href="assets/banner-black.png?raw=1">тёмная тема</a></sub>
+<p align="center"><sub><a href="assets/banner-white.png?raw=1">Светлый интерфейс ↗</a> · <a href="assets/banner-black.png?raw=1">Тёмный интерфейс ↗</a></sub></p>
 
 ## Возможности
 
