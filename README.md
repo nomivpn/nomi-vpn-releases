@@ -11,7 +11,8 @@
 <p align="center">Подключайтесь к VPN, выбирайте локации и управляйте подпиской в одном приложении.</p>
 
 <p align="center">
-  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest/download/NomiVPN-Windows-x64-Setup.exe"><img src="assets/download-ru.svg" width="250" height="50" alt="Скачать Nomi VPN для Windows (x64)"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest/download/NomiVPN-Windows-x64-Setup.exe#gh-light-mode-only"><img src="assets/download-ru.svg" width="190" height="42" alt="Скачать Nomi VPN для Windows (x64)"></a>
+  <a href="https://github.com/nomivpn/nomi-vpn-releases/releases/latest/download/NomiVPN-Windows-x64-Setup.exe#gh-dark-mode-only"><img src="assets/download-ru-dark.svg" width="190" height="42" alt="Скачать Nomi VPN для Windows (x64)"></a>
 </p>
 
 <p align="center">
